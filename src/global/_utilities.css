@@ -14,15 +14,15 @@
   }
 
   h2 {
-    @apply text-xl font-heading mb-1 md:mb-2;
+    @apply text-3xl font-heading font-bold mb-1;
   }
 
   h3 {
-    @apply text-lg mb-1 md:mb-2;
+    @apply text-2xl font-heading font-bold mb-0.5;
   }
 
   p {
-    @apply text-base mt-0.75 mb-0.75;
+    @apply text-base my-0.5;
 
     &:first-child {
       @apply mt-0;
@@ -58,4 +58,8 @@
   --tw-current: currentColor; /* Fix firefox currentColor variable bug */
 
   @apply no-underline bg-[linear-gradient(90deg,var(--tw-current),var(--tw-current))] [--tw-current:currentColor] bg-bottom-left bg-size-[0_1px] hover:bg-size-[100%_1px] bg-no-repeat transition-[background-size] duration-initial ease-in-out;
+}
+
+@utility shadow-base {
+  @apply shadow-lg shadow-nearblack hover:shadow-md active:shadow-xs;
 }

@@ -7,37 +7,15 @@
 
   let activeLink = 'resume';
 
-  const links: LinkItem[] = [
-    {
-      id: 'youtube',
-      link: 'https://www.youtube.com/@tranchdazzle',
-      icon: faYoutube,
-      text: 'YouTube',
-    },
-    {
-      id: 'instagram',
-      link: 'https://www.instagram.com/tranchdazzle',
-      icon: faInstagram,
-      text: 'Instagram',
-    },
-    {
-      id: 'website',
-      link: 'https://tommaso.cc',
-      icon: faEarthAmericas,
-      text: 'Website',
-    },
-    {
-      id: 'resume',
-      link: '#',
-      text: 'Résumé',
-    },
-  ];
+  const links: LinkItem[] = [];
 </script>
 
-<ul class="list-none grid grid-cols-1 gap-1 my-1">
-  {#each links as linkItem}
-    <li>
-      <a class="rounded-full transition-all flex gap-[0.5em] items-center px-1 text-primary-5 font-bold text-sm py-0.75 border bg-white overflow-hidden " href={linkItem.link}><FontAwesomeIcon class="text-lg" icon={linkItem.icon || faExternalLinkSquare} />{linkItem.text}</a>
-    </li>
-  {/each}
-</ul>
+{#if links.length}
+  <ul class="list-none grid grid-cols-1 gap-1 my-1">
+    {#each links as linkItem}
+      <li>
+        <a class="rounded-full transition-all flex gap-[0.5em] items-center px-1 text-white font-bold text-lg py-0.75 bg-primary-5 overflow-hidden shadow-base" href={linkItem.link}><FontAwesomeIcon class="text-2xl" icon={linkItem.icon || faExternalLinkSquare} />{linkItem.text}</a>
+      </li>
+    {/each}
+  </ul>
+{/if}

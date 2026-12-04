@@ -21,6 +21,6 @@ export interface EventData {
   image_src?: string
   /** Falls back to the title when omitted. */
   image_alt?: string
-  subtitle?: string
+  location?: string
   date?: string
 }
