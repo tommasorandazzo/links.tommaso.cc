@@ -1,0 +1,61 @@
+@layer utilities {
+  /** Visually Hidden */
+  .visually-hidden {
+    position: absolute !important; /* stylelint-disable-line declaration-no-important */
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    word-wrap: normal;
+    clip: rect(1px, 1px, 1px, 1px);
+  }
+
+  h1 {
+    @apply text-title leading-tight font-heading font-bold mb-1 md:mb-0;
+  }
+
+  h2 {
+    @apply text-xl font-heading mb-1 md:mb-2;
+  }
+
+  h3 {
+    @apply text-lg mb-1 md:mb-2;
+  }
+
+  p {
+    @apply text-base mt-0.75 mb-0.75;
+
+    &:first-child {
+      @apply mt-0;
+    }
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+
+  ul:not([class]) {
+    @apply text-base list-disc ml-1;
+  }
+
+  ol:not([class]) {
+    @apply text-base list-decimal ml-1;
+  }
+
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
+
+/* Animated Underline (hide on hover) */
+@utility animated-underline {
+  @apply no-underline bg-[linear-gradient(90deg,var(--tw-current),var(--tw-current))] [--tw-current:currentColor] bg-bottom-left bg-size-[100%_1px] hover:bg-size-[0_1px] bg-no-repeat transition-[background-size] ease-in-out;
+}
+
+/* Animated Underline - Inverse (show on hover) */
+@utility animated-underline-reverse {
+  --tw-current: currentColor; /* Fix firefox currentColor variable bug */
+
+  @apply no-underline bg-[linear-gradient(90deg,var(--tw-current),var(--tw-current))] [--tw-current:currentColor] bg-bottom-left bg-size-[0_1px] hover:bg-size-[100%_1px] bg-no-repeat transition-[background-size] duration-initial ease-in-out;
+}

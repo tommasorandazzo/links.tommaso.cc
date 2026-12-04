@@ -1,0 +1,14 @@
+@import '../../../app.css';
+@import '@splidejs/splide/dist/css/splide-core.min.css';
+
+.splide__arrows {
+  @apply my-1 flex justify-end;
+}
+
+.splide__arrow {
+  @apply text-4xl text-offwhite transition-colors;
+
+  &[disabled] {
+    @apply text-primary-5;
+  }
+}

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import '@splidejs/splide/dist/css/splide-core.min.css';
+@import './global/_variables.css';
+@import './global/_utilities.css';
+
+@utility container {
+  max-width: var(--breakpoint-2xl);
+}
+
+:root {
+  @apply text-[16px] text-white bg-nearblack scheme-dark;
+}
+
+body {
+  @apply text-[16px];
+}
+
+body * {
+  @apply duration-initial ease-in-out;
+}
+
+*,
+*::after,
+*::before {
+  scroll-margin-top: calc(var(--spacing) * 4);
+  scroll-behavior: smooth;
+  outline-color: var(--color-secondary-1);
+}
+
+button,
+a {
+  cursor: pointer;
+}
