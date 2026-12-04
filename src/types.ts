@@ -2,10 +2,8 @@ import type { IconDefinition } from '@fortawesome/fontawesome-svg-core'
 
 export interface LinkItem {
   id: string
-  link: string
-  text: string
-  /** Falls back to a generic external link icon when omitted. */
-  icon?: IconDefinition
+  href: string
+  title: string
 }
 
 export interface SocialLinkItem extends LinkItem {

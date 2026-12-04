@@ -14,7 +14,7 @@
         result => events = result,
         error => console.error(error),
       );
-  })()
+  })();
 </script>
 
 {#if events.length}
