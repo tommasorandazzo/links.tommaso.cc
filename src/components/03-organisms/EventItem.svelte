@@ -1,5 +1,9 @@
-<script>
-  let {image_src, image_alt, title, subtitle, date, link} = $props();
+<script lang="ts">
+  import type { EventData } from '../../types';
+
+  type Props = EventData & { image_src: string };
+
+  let {image_src, image_alt, title, subtitle, date, link}: Props = $props();
 </script>
 
 <a href={link} target="_self" class="rounded-2xl block bg-primary-5 overflow-hidden">

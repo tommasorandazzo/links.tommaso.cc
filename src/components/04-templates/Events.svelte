@@ -1,9 +1,11 @@
-<script>
+<script lang="ts">
 	import EventItem from '../03-organisms/EventItem.svelte';
 	import Slider from '../03-organisms/Slider/Slider.svelte';
 	import { SplideSlide } from '@splidejs/svelte-splide';
 
-  const events = [
+  import type { EventData } from '../../types';
+
+  const events: EventData[] = [
     {
       image_src: 'https://placeimg.dev/900x600?gradient=C5BFF8,e7e5f2&text=Splide+Slide',
       image_alt: 'Placeholder Image',

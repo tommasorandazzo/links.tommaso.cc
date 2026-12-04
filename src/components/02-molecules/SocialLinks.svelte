@@ -1,9 +1,11 @@
-<script>
+<script lang="ts">
   import { FontAwesomeIcon } from '@fortawesome/svelte-fontawesome';
   import { faYoutube, faInstagram } from '@fortawesome/free-brands-svg-icons';
   import { faEarthAmericas, faFileLines, faSquareXmark } from '@fortawesome/free-solid-svg-icons';
 
-  const links = [
+  import type { SocialLinkItem } from '../../types';
+
+  const links: SocialLinkItem[] = [
     {
       id: 'youtube',
       link: 'https://www.youtube.com/@tranchdazzle',

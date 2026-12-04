@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import Events from './components/04-templates/Events.svelte';
 	import SocialLinks from './components/02-molecules/SocialLinks.svelte';
 	import StandardLinks from './components/02-molecules/StandardLinks.svelte';

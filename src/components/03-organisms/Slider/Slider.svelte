@@ -1,11 +1,13 @@
-<script>
-  let { children } = $props();
-  import { Splide, SplideTrack } from '@splidejs/svelte-splide';
+<script lang="ts">
+  import type { Snippet } from 'svelte';
+  import { Splide, SplideTrack, type Options } from '@splidejs/svelte-splide';
   import './Slider.css';
 	import { FontAwesomeIcon } from '@fortawesome/svelte-fontawesome';
 	import { faChevronCircleLeft, faChevronCircleRight } from '@fortawesome/free-solid-svg-icons';
 
-  const splideOptions = {
+  let { children }: { children: Snippet } = $props();
+
+  const splideOptions: Options = {
     rewind: false,
     perPage: 2.5,
     perMove: 2,

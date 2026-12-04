@@ -1,4 +1,4 @@
-# Svelte + Vite
+# Svelte + TypeScript + Vite
 
 This template should help get you started developing with Svelte in Vite.
 
@@ -25,9 +25,9 @@ Should you later need the extended capabilities and extensibility provided by Sv
 
 Other templates indirectly recommend extensions via the README, but this file allows VS Code to prompt the user to install the recommended extension upon opening the project.
 
-**Why enable `checkJs` in the JS template?**
+**How do I type check?**
 
-It is likely that most cases of changing variable types in runtime are likely to be accidental, rather than deliberate. This provides advanced typechecking out of the box. Should you like to take advantage of the dynamically-typed nature of JavaScript, it is trivial to change the configuration.
+Run `npm run check`. Vite strips types without checking them, so `dev` and `build` will not report type errors.
 
 **Why is HMR not preserving my local component state?**
 
@@ -35,8 +35,8 @@ HMR state preservation comes with a number of gotchas! It has been disabled by d
 
 If you have state that's important to retain within a component, consider creating an external store which would not be replaced by HMR.
 
-```js
-// store.js
+```ts
+// store.ts
 // An extremely simple external store
 import { writable } from 'svelte/store'
 export default writable(0)

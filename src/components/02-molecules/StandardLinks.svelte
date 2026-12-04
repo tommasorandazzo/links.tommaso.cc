@@ -1,11 +1,13 @@
-<script>
+<script lang="ts">
   import { FontAwesomeIcon } from '@fortawesome/svelte-fontawesome';
   import { faYoutube, faInstagram } from '@fortawesome/free-brands-svg-icons';
   import { faEarthAmericas, faExternalLinkSquare, faFileLines } from '@fortawesome/free-solid-svg-icons';
 
+  import type { LinkItem } from '../../types';
+
   let activeLink = 'resume';
 
-  const links = [
+  const links: LinkItem[] = [
     {
       id: 'youtube',
       link: 'https://www.youtube.com/@tranchdazzle',
